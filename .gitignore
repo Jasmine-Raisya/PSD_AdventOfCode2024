@@ -1,0 +1,17 @@
+# 1. Ignore everything by default
+*
+
+# 2. Do not ignore directories
+!*/
+
+# 3. Allow source code
+!*.cpp
+!*.hpp
+!*.h
+
+# 4. Allow text input files (e.g., 3.txt)
+!*.txt
+
+# 5. Allow configuration and documentation
+!.gitignore
+!README.md
